@@ -20,7 +20,7 @@
     "coupons",
     "website editing"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://orderain.com/mcp",
   "supportUrl": "https://orderain.com/contact",
   "privacyPolicyUrl": "https://orderain.com/privacy-policy",
