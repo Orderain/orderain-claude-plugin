@@ -29,6 +29,10 @@ For a redesign, offer a separate branch with `start_experiment`. The live site s
 2. Show that list. Publishing covers every page with unpublished changes, also changes made by someone else.
 3. Call it again with `confirm: true` only after the owner has agreed to that list.
 
+## Delete
+
+`remove_page_block` takes a section out of the draft. `delete_page` removes the whole page, also from the live site. Call it first without `confirm`, show the page's name and address, and confirm only after the owner has agreed to delete that page.
+
 ## Go back
 
 Find the version with `list_site_versions`, show what would change with `get_site_version_diff`, and load it with `restore_site_version`. It goes live only after publishing. Products, orders and customers are not affected.

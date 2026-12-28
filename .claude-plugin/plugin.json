@@ -1,7 +1,7 @@
 {
   "name": "orderain",
   "displayName": "Orderain",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run your Orderain online store by asking: check sales and stock, manage products, orders and coupons, and edit your website pages.",
   "author": {
     "name": "Orderain LLC",

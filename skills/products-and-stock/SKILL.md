@@ -30,4 +30,8 @@ Find the item first and read its current values. If more than one item matches t
 
 ## Afterwards
 
-Say what changed, with the new values. If Orderain refuses a change, give its reason in plain words. Deleting works only if the owner allowed it when connecting; if it is refused, explain that they can connect again and tick Delete.
+Say what changed, with the new values. If Orderain refuses a change, give its reason in plain words.
+
+## Deleting
+
+Name exactly what will be deleted and wait for the owner to agree, one item or one agreed list at a time. Say that it may not be possible to undo. Deleting a digital file takes the download away from customers who already bought it. Most deleting works only if the owner allowed Delete when connecting; if it is refused, explain that they can connect again and tick Delete.
