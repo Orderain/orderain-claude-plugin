@@ -9,6 +9,7 @@
     "url": "https://orderain.com"
   },
   "homepage": "https://orderain.com/mcp",
+  "repository": "https://github.com/Orderain/orderain-claude-plugin",
   "license": "MIT",
   "keywords": [
     "orderain",

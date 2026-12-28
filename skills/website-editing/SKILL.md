@@ -11,7 +11,7 @@ Every edit goes to a draft. Shoppers see it only after publishing.
 
 1. Find the page with `list_pages`. Only pages marked `editable` can be changed; sign-in, account and checkout pages can't.
 2. Read the page with `get_page` and the section with `get_page_block`.
-3. Read the rules for that type of section with `get_block_contract`.
+3. Look up the HTML format that type of section accepts with `get_block_contract`.
 4. Change only what the owner asked for and keep the rest of the section's HTML as it is. `update_page_block` replaces the whole section, so send all of it.
 5. Show the result with `preview_page`. Check the phone layout too, with `viewport` set to `mobile`.
 
