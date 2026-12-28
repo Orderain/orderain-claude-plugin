@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "orderain": {
+      "type": "http",
+      "url": "https://mcp.orderain.com/mcp"
+    }
+  }
+}
